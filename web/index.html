@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="../dist/gui/gui.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="divList"></div>
+    <div>
+            <label>Prznieś kartę </label>
+            <select id="cardSelect" onchange="changeSelect()">
+            </select>
+            <label>z </label>
+            <label id="currentZoneLabel">obecnej strefy</label>
+            <label> do </label>
+            <select id="targetZoneSelect">
+                <option value="">Wybierz...</option>
+            </select>
+            <button id="moveButton">Przenieś</button>
+    </div>
+    <div>
+            <label>Wprowadź numer id nowej karty: </label>
+            <input id="cid" type="number"><br>
+            <label>Wprowadź imie właściciela nowej karty: </label>
+            <input id="name" type="text"><br>
+            <label>Wprowadź nazwisko włąściciela nowej karty: </label>
+            <input id="surname" type="text"><br>
+            <button id="addButton">Dodaj</button>
+    </div>
+</body>
+</html>
